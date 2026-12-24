@@ -1,6 +1,2 @@
-\## Project Image
-
-
-
-!\[Project Image](IMAGES/project-image.png)
+!\[Project Image](IMAGES/anypic.png)
 
